@@ -1,0 +1,22 @@
+# Data files
+*.csv
+*.xlsx
+*.json
+!workflow.json
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+*.log
+
+# Secrets (never commit these)
+.env
+.env.local
+credentials.json
+token.json
